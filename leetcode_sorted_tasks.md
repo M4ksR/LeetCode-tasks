@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 14
-❌ - 102
+✅ - 15
+❌ - 101
 ```
 
 ✅2. Add Two Numbers
@@ -499,10 +499,18 @@ https://leetcode.com/problems/combination-sum-ii/
 
 ---
 
-❌43. Multiply Strings
+✅43. Multiply Strings
 https://leetcode.com/problems/multiply-strings/
 
+делаем умножение num1 на цифры num2  
+массив res заполняем n + m количеством нулей  
+если цифра >= 10 то запоминаем остаток а в res на нужную позицию  
+прибавляем последнюю цифру текущего числа  
 
+делаем проход по res. если число >= 10 то записываем последнюю цифру  
+а остаток переносим на следующий разряд  
+
+удаляем ведущие нули и собираем массив в строку  
 
 ---
 
