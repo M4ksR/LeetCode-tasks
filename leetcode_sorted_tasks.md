@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 15
-❌ - 101
+✅ - 19
+❌ - 97
 ```
 
 ✅2. Add Two Numbers
@@ -551,17 +551,21 @@ https://leetcode.com/problems/spiral-matrix/
 
 ---
 
-❌55. Jump Game
+✅55. Jump Game
 https://leetcode.com/problems/jump-game/
 
-
+делаем проход справа налево. если финальная позиция достижима из  
+текущей, то финальная позиция становится на место текущей  
+каждую итерацию цикла смещаемся на единицу влево  
+если по итогу мы смогли финальной позицией добраться до 0 индекса то ответ true 
 
 ---
 
-❌56. Merge Intervals
+✅56. Merge Intervals
 https://leetcode.com/problems/merge-intervals/
 
-
+если конец предыдущего интервала больше начала следующего то объединяем интервалы  
+иначе складываем в результат  
 
 ---
 
@@ -579,17 +583,21 @@ https://leetcode.com/problems/rotate-list/
 
 ---
 
-❌62. Unique Paths
+✅62. Unique Paths
 https://leetcode.com/problems/unique-paths/
 
-
+попасть в клетку мы можем только слева и сверху поэтому используем формулу  
+```math
+dp[i][j] = dp[i - 1][j] + dp[i][j - 1]
+```
 
 ---
 
-❌63. Unique Paths II
+✅63. Unique Paths II
 https://leetcode.com/problems/unique-paths-ii/
 
-
+если в текущей клетке препятствие то устанавливаем 0 и идем дальше  
+иначе записываем сумму левой и верхней клетки  
 
 ---
 
