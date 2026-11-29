@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 19
-❌ - 97
+✅ - 20
+❌ - 96
 ```
 
 ✅2. Add Two Numbers
@@ -615,10 +615,12 @@ https://leetcode.com/problems/set-matrix-zeroes/
 
 ---
 
-❌74. Search a 2D Matrix
+✅74. Search a 2D Matrix
 https://leetcode.com/problems/search-a-2d-matrix/
 
-
+сначала бинарным поиском находим левый и правый указатели на 2 соседние строки  
+выбираем из этих строк ту у которой первый элемент меньше target  
+далее запускаем бинарный поиск по столбцам этой строки  
 
 ---
 
