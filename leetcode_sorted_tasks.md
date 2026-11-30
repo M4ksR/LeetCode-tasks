@@ -346,7 +346,7 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 20
+✅ - 21
 ❌ - 96
 ```
 
@@ -1111,6 +1111,16 @@ https://leetcode.com/problems/subarray-sum-equals-k/
 https://leetcode.com/problems/subtree-of-another-tree/
 
 
+
+---
+
+✅576. Permutation in String
+https://leetcode.com/problems/permutation-in-string/
+
+создать фиксированный массив под буквы s1 и заполнить массив для s2  
+если массивы не эквивалентны то проходимся дальше по буквам s2  
+убираем первую букву и добавляем последнюю. снова проверяем эквивалентность  
+массивов. так проходимся по всему s2  
 
 ---
 
