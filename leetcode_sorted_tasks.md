@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 23
-❌ - 94
+✅ - 25
+❌ - 92
 ```
 
 ✅2. Add Two Numbers
@@ -541,10 +541,14 @@ https://leetcode.com/problems/powx-n/
 
 ---
 
-❌53. Maximum Subarray
+✅53. Maximum Subarray
 https://leetcode.com/problems/maximum-subarray/
 
+реализовываем динамическое программирование по формуле
 
+```math
+dp[i] = max(dp[i - 1] + nums[i], nums[i])
+```
 
 ---
 
@@ -628,10 +632,13 @@ https://leetcode.com/problems/search-a-2d-matrix/
 
 ---
 
-❌78. Subsets
+✅78. Subsets
 https://leetcode.com/problems/subsets/
 
+начиная с пустого массива постепенно кладем в него 1 цифру запускаем  
+рекурсивный поиск следующих элементов и удаляем добавленную цифру
 
+<img src="images\78.png" width="400" height="200">
 
 ---
 
