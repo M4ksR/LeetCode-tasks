@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 21
-❌ - 96
+✅ - 23
+❌ - 94
 ```
 
 ✅2. Add Two Numbers
@@ -366,10 +366,12 @@ https://leetcode.com/problems/longest-substring-without-repeating-characters/
 
 ---
 
-❌5. Longest Palindromic Substring
+✅5. Longest Palindromic Substring
 https://leetcode.com/problems/longest-palindromic-substring/
 
-
+для каждой позиции i начинаем работать с указателями l = r = i и  
+l = i, r = i + 1.  проверяем s[l] == s[r]. если выполнилось - считаем длину  
+и сравниваем с максимальной а если нет то заканчиваем проверку  
 
 ---
 
@@ -522,10 +524,12 @@ https://leetcode.com/problems/permutations/
 
 ---
 
-❌49. Group Anagrams
+✅49. Group Anagrams
 https://leetcode.com/problems/group-anagrams/
 
-
+создаем словарь где в качестве ключа будет использоваться фиксированный массив  
+длины 26 содержащий частоты повторения букв в каждом слове а в качестве значения  
+будет вектор строк у которых совпали ключи  
 
 ---
 
