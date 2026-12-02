@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 25
-❌ - 92
+✅ - 27
+❌ - 90
 ```
 
 ✅2. Add Two Numbers
@@ -642,17 +642,21 @@ https://leetcode.com/problems/subsets/
 
 ---
 
-❌79. Word Search
+✅79. Word Search
 https://leetcode.com/problems/word-search/
 
-
+делаем перебор всех букв доски. если буква совпадает с первой буквой искомого  
+слова то выполняем из нее dfs
 
 ---
 
-❌90. Subsets II
+✅90. Subsets II
 https://leetcode.com/problems/subsets-ii/
 
+для поиска дубликатов можно использовать либо unordered_set с собственным хешем  
+либо на одном уровне рекурсии проверять что текущий элемент не равен предыдущему  
 
+<img src="images\90.png" width="400" height="200">
 
 ---
 
