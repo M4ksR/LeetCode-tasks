@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 27
-❌ - 90
+✅ - 28
+❌ - 89
 ```
 
 ✅2. Add Two Numbers
@@ -667,10 +667,14 @@ https://leetcode.com/problems/decode-ways/
 
 ---
 
-❌98. Validate Binary Search Tree
+✅98. Validate Binary Search Tree
 https://leetcode.com/problems/validate-binary-search-tree/
 
+на каждом шаге рекурсии проверяем что текущее значение входит в наше окно  
+начальное окно (LLONG_MIN, LLONG_MAX) далее при шаге влево: правая граница → currVal  
+а при шаге вправо: левая граница → currVal
 
+<img src="images\98.png" width="400" height="200">
 
 ---
 
