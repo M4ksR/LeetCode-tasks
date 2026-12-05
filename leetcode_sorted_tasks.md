@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 28
-❌ - 89
+✅ - 30
+❌ - 87
 ```
 
 ✅2. Add Two Numbers
@@ -678,17 +678,32 @@ https://leetcode.com/problems/validate-binary-search-tree/
 
 ---
 
-❌102. Binary Tree Level Order Traversal
+✅102. Binary Tree Level Order Traversal
 https://leetcode.com/problems/binary-tree-level-order-traversal/
 
-
+запоминаем размер очереди и извлекаем из нее столько элементов  
+для каждого элемента добавляем в очередь его ребенка  
 
 ---
 
-❌103. Binary Tree Zigzag Level Order Traversal
+✅103. Binary Tree Zigzag Level Order Traversal
 https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
 
+1 уровень →  
+2 уровень ←  
+3 уровень →  
+4 уровень ←  
+...  
 
+используем двустороннюю очередь  
+
+**если i - четное:**  
+  элементы извлекаем с начала  
+  новые кладем в конец. сначала левый узел потом правый  
+
+**если i - нечетное:**  
+  элементы извлекаем с конца  
+  новые кладем в начало. сначала правый узел потом левый  
 
 ---
 
@@ -1256,7 +1271,7 @@ https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/
 ---
 
 
-## 🟡Hard (15)
+## 🟡Hard
 ```
 ✅ - 1
 ❌ - 14
