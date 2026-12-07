@@ -840,10 +840,14 @@ https://leetcode.com/problems/rotate-array/
 
 ---
 
-❌198. House Robber
+✅198. House Robber
 https://leetcode.com/problems/house-robber/
 
+запоминаем 2 предпоследних значения и используем формулу динамического подсчета
 
+```math
+dp[i] = max(dp[i - 2] + nums[i], dp[i - 1])
+```
 
 ---
 
