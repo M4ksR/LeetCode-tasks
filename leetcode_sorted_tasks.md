@@ -346,8 +346,8 @@ https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
 
 ## 🟡Medium
 ```
-✅ - 30
-❌ - 87
+✅ - 32
+❌ - 85
 ```
 
 ✅2. Add Two Numbers
