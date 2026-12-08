@@ -812,10 +812,10 @@ https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 
 ---
 
-❌155. Min Stack
+✅155. Min Stack
 https://leetcode.com/problems/min-stack/
 
-
+в векторе храним пару чисел - текущее значение и минимум на текущем уровне
 
 ---
 
