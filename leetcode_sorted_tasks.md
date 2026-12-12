@@ -1410,3 +1410,18 @@ https://leetcode.com/problems/lfu-cache/
 
 
 ---
+
+✅1944. Number of Visible People in a Queue
+https://leetcode.com/problems/number-of-visible-people-in-a-queue/description/
+
+заводим счетчик counter
+пока стек не пуст и на вершине стека лежит число меньшее текущего
+извлекаем это число и увеличиваем counter
+
+если в результате цикла стек стал пустым то записываем counter
+иначе counter + 1 потому что в таком случае мы будем видеть
+еще и число которое находится перед всеми извлеченными
+
+в стек кладем текущее число
+
+---
